@@ -1,8 +1,3 @@
-import os, zipfile
-
-readme_path = "/mnt/data/README_AuditLoggingJPA.md"
-readme = # Audit Logging with JPA Entity Listeners
-
 ## Project Description
 
 This project demonstrates an audit logging system built with Java, Jakarta Persistence (JPA), Hibernate ORM, and an embedded H2 database.
@@ -92,24 +87,6 @@ After these operations, the application queries the `AuditLog` entity and prints
 ## Output Screenshots
 
 Add your genuine screenshots captured after running the application. Save them in a folder named `screenshots` in the repository root, using the filenames below. GitHub will then display them in this README.
-
-### 1. Application execution
-
-Shows the Maven command and successful execution in the VS Code terminal.
-
-![Application execution screenshot](screenshots/01-project-running.png)
-
-### 2. Audit log output
-
-Shows the INSERT, UPDATE, and DELETE records, including usernames and timestamps.
-
-![Audit log output screenshot](screenshots/02-audit-log-output.png)
-
-### 3. Project structure (optional)
-
-Shows the Java source files and `persistence.xml` in the VS Code Explorer.
-
-![Project structure screenshot](screenshots/03-project-structure.png)
 
 ## How It Works
 
